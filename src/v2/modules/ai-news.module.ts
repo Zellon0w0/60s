@@ -109,14 +109,11 @@ class ServiceAINews {
 
     const news = this.#correctDate(rawNews)
 
-    console.log(news)
-
     if (all) {
       filteredNews = news
     } else if (requestDate) {
       // 直接使用标准化日期进行匹配
       filteredNews = news.filter((item) => item.date === requestDate)
-      console.log(requestDate, filteredNews)
     }
 
     return {
